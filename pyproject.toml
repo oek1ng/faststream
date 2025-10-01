@@ -13,6 +13,7 @@ authors = [
 
 keywords = [
     "rabbitmq",
+    "zeromq",
     "kafka",
     "framework",
     "nats",
@@ -82,6 +83,9 @@ cli = [
 ]
 
 prometheus = ["prometheus-client>=0.20.0,<0.30.0"]
+zero = [
+    "pyzmq>=27.1.0",
+]
 
 [dependency-groups]
 optionals = ["faststream[rabbit,kafka,confluent,nats,redis,otel,cli,prometheus]"]

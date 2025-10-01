@@ -5,6 +5,7 @@ from weakref import WeakSet
 
 from faststream._internal.configs import BrokerConfig, BrokerConfigType, ConfigComposition
 from faststream._internal.types import BrokerMiddleware, MsgType
+from faststream.redis.broker.router import RedisRouter
 
 if TYPE_CHECKING:
     from fast_depends.dependencies import Dependant
